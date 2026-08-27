@@ -1,0 +1,4 @@
+{
+  "accessToken": "你的 accessToken",
+  "machineId": "你的 machineId（任意 UUID 即可）"
+}

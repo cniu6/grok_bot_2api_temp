@@ -1,0 +1,25 @@
+{
+  "name": "grok-bot-2api",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Grok Bot 本地 OpenAI 兼容 API 网关",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "esbuild local-api/server.ts --bundle --format=cjs --platform=node --outfile=local-api/dist/server.cjs && esbuild local-api/get-token.ts --bundle --format=cjs --platform=node --outfile=local-api/dist/get-token.cjs",
+    "start": "node local-api/dist/server.cjs",
+    "token": "node local-api/dist/get-token.cjs"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "^1.10.1",
+    "@connectrpc/connect": "^1.6.1",
+    "@connectrpc/connect-node": "^1.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.2.0",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+local-api/dist/
+local-api/server.log
+local-api/local-token.json
+local-api/models-*.json
+local-api/chat-*.json
+local-api/account-*.json
+*.log
+.DS_Store
